@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="288" height="176" viewBox="0 0 288 176" role="img" aria-label="the Album scroll panel item">
+  <!-- IKARUS — made by AyeJayS47 [IKARUS Software]: the preview picture of the Album scroll panel item -->
+  <rect width="288" height="176" rx="24" fill="#06080d"/>
+  <rect x="1" y="1" width="286" height="174" rx="23" fill="none" stroke="#ffffff" stroke-opacity=".14" stroke-width="2"/>
+  <rect x="22" y="56" width="40" height="40" rx="10" fill="#ffffff" fill-opacity=".14"/>
+  <rect x="70" y="48" width="52" height="52" rx="12" fill="#ffffff" fill-opacity=".22"/>
+  <rect x="166" y="48" width="52" height="52" rx="12" fill="#ffffff" fill-opacity=".22"/>
+  <rect x="226" y="56" width="40" height="40" rx="10" fill="#ffffff" fill-opacity=".14"/>
+  <rect x="112" y="34" width="64" height="64" rx="14" fill="#0a84ff"/>
+  <path d="M138 56 L154 66 L138 76 Z" fill="#06080d" fill-opacity=".6"/>
+  <text x="144" y="122" text-anchor="middle" font-family="Monocraft, 'JetBrains Mono', ui-monospace, monospace" font-size="13" font-weight="700" fill="#ffffff" fill-opacity="1">Dead Club City</text>
+  <text x="144" y="156" text-anchor="middle" font-family="Monocraft, 'JetBrains Mono', ui-monospace, monospace" font-size="13" font-weight="400" fill="#ffffff" fill-opacity=".62">Your albums, one click plays</text>
+</svg>
