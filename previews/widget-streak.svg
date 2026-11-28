@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="288" height="176" viewBox="0 0 288 176" role="img" aria-label="the Streak widget">
+  <!-- IKARUS — made by AyeJayS47 [IKARUS Software]: the preview picture of the Streak widget -->
+  <rect width="288" height="176" rx="24" fill="#06080d"/>
+  <rect x="1" y="1" width="286" height="174" rx="23" fill="none" stroke="#ffffff" stroke-opacity=".14" stroke-width="2"/>
+  <g font-family="Monocraft, 'JetBrains Mono', ui-monospace, monospace" fill="#ffffff">
+    <text x="28" y="44" font-size="15">Stretch</text>
+    <text x="28" y="88" font-size="40" font-weight="800">12</text><text x="88" y="88" font-size="15" fill-opacity=".62">days · best 21</text>
+    <circle cx="40" cy="116" r="8"/><circle cx="64" cy="116" r="8"/><circle cx="88" cy="116" r="8"/><circle cx="112" cy="116" r="8" fill="none" stroke="#ffffff" stroke-opacity=".4" stroke-width="2"/>
+    <circle cx="136" cy="116" r="8"/><circle cx="160" cy="116" r="8"/><circle cx="184" cy="116" r="8" fill="none" stroke="#0a84ff" stroke-width="3"/>
+    <text x="144" y="158" text-anchor="middle" font-size="13" fill-opacity=".62">The last seven days</text>
+  </g>
+</svg>
