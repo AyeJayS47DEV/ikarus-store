@@ -1,11 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="288" height="176" viewBox="0 0 288 176" role="img" aria-label="the World clock widget">
   <!-- IKARUS — made by AyeJayS47 [IKARUS Software]: the preview picture of the World clock widget -->
-  <defs>
-    <radialGradient id="glow" cx=".9" cy="0" r=".9"><stop offset="0" stop-color="#0a84ff" stop-opacity=".34"/><stop offset="1" stop-color="#0a84ff" stop-opacity="0"/></radialGradient>
-    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5ac8fa" stop-opacity=".55"/><stop offset=".5" stop-color="#0a84ff" stop-opacity=".12"/><stop offset="1" stop-color="#000000" stop-opacity=".4"/></linearGradient>
-  </defs>
-  <rect width="288" height="176" rx="30" fill="#06080d"/>
-  <rect width="288" height="176" rx="30" fill="url(#glow)"/>
-  <rect x="1" y="1" width="286" height="174" rx="29" fill="none" stroke="url(#rim)" stroke-width="2"/>
-  <text x="144" y="62" text-anchor="middle" font-family="Monocraft, 'JetBrains Mono', ui-monospace, monospace" font-size="15" font-weight="700" fill="#5ac8fa" fill-opacity="1">TOKYO</text><text x="144" y="116" text-anchor="middle" font-family="Monocraft, 'JetBrains Mono', ui-monospace, monospace" font-size="54" font-weight="700" fill="#ffffff" fill-opacity="1.0">09:47</text><text x="144" y="144" text-anchor="middle" font-family="Monocraft, 'JetBrains Mono', ui-monospace, monospace" font-size="13" font-weight="400" fill="#ffffff" fill-opacity="0.55">8 hours ahead</text>
+  <rect width="288" height="176" rx="24" fill="#06080d"/>
+  <rect x="1" y="1" width="286" height="174" rx="23" fill="none" stroke="#ffffff" stroke-opacity=".14" stroke-width="2"/>
+  <g font-family="Monocraft, 'JetBrains Mono', ui-monospace, monospace" fill="#ffffff">
+    <text x="28" y="44" font-size="15">New York</text><text x="28" y="60" font-size="12" fill-opacity=".62">−5 h</text>
+    <text x="260" y="52" text-anchor="end" font-size="22" font-weight="800">04:41</text>
+    <text x="28" y="88" font-size="15">Tokyo</text><text x="28" y="104" font-size="12" fill-opacity=".62">+9 h · tomorrow</text>
+    <text x="260" y="96" text-anchor="end" font-size="22" font-weight="800">18:41</text>
+    <text x="28" y="132" font-size="15">Sydney</text><text x="28" y="148" font-size="12" fill-opacity=".62">+11 h · tomorrow</text>
+    <text x="260" y="140" text-anchor="end" font-size="22" font-weight="800">20:41</text>
+  </g>
 </svg>
