@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="288" height="176" viewBox="0 0 288 176" role="img" aria-label="the System rings widget">
+  <!-- IKARUS — made by AyeJayS47 [IKARUS Software]: the preview picture of the System rings widget -->
+  <rect width="288" height="176" rx="24" fill="#06080d"/>
+  <rect x="1" y="1" width="286" height="174" rx="23" fill="none" stroke="#ffffff" stroke-opacity=".14" stroke-width="2"/>
+  <g font-family="Monocraft, 'JetBrains Mono', ui-monospace, monospace" fill="#ffffff" text-anchor="middle">
+    <circle cx="70" cy="72" r="30" fill="none" stroke="#ffffff" stroke-opacity=".16" stroke-width="8"/>
+    <path d="M70 42 A30 30 0 0 1 99.8 68.2" fill="none" stroke="#ffffff" stroke-opacity=".92" stroke-width="8" stroke-linecap="round"/>
+    <text x="70" y="77" font-size="13" font-weight="700">23%</text><text x="70" y="122" font-size="12" fill-opacity=".62">CPU</text>
+    <circle cx="144" cy="72" r="30" fill="none" stroke="#ffffff" stroke-opacity=".16" stroke-width="8"/>
+    <path d="M144 42 A30 30 0 1 1 128.9 97.9" fill="none" stroke="#ffffff" stroke-opacity=".92" stroke-width="8" stroke-linecap="round"/>
+    <text x="144" y="77" font-size="13" font-weight="700">58%</text><text x="144" y="122" font-size="12" fill-opacity=".62">RAM</text>
+    <circle cx="218" cy="72" r="30" fill="none" stroke="#ffffff" stroke-opacity=".16" stroke-width="8"/>
+    <path d="M218 42 A30 30 0 1 1 203.6 45.7" fill="none" stroke="#ff9f0a" stroke-width="8" stroke-linecap="round"/>
+    <text x="218" y="77" font-size="13" font-weight="700">92%</text><text x="218" y="122" font-size="12" fill-opacity=".62">GPU</text>
+    <text x="144" y="156" font-size="13" fill-opacity=".62">Processor, memory, graphics</text>
+  </g>
+</svg>
