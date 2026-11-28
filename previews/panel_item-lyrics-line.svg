@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="288" height="176" viewBox="0 0 288 176" role="img" aria-label="the Lyrics line panel item">
+  <!-- IKARUS — made by AyeJayS47 [IKARUS Software]: the preview picture of the Lyrics line panel item -->
+  <rect width="288" height="176" rx="24" fill="#06080d"/>
+  <rect x="1" y="1" width="286" height="174" rx="23" fill="none" stroke="#ffffff" stroke-opacity=".14" stroke-width="2"/>
+  <rect x="20" y="50" width="248" height="56" rx="28" fill="#ffffff" fill-opacity=".07"/>
+  <rect x="20.5" y="50.5" width="247" height="55" rx="27.5" fill="none" stroke="#ffffff" stroke-opacity=".18"/>
+  <text x="44" y="83" font-family="Monocraft, 'JetBrains Mono', ui-monospace, monospace" font-size="14" font-weight="700"><tspan fill="#0a84ff">Waiting in&#160;</tspan><tspan fill="#ffffff" fill-opacity=".45">a car</tspan></text>
+  <rect x="44" y="92" width="84" height="3" rx="1.5" fill="#0a84ff"/>
+  <text x="144" y="156" text-anchor="middle" font-family="Monocraft, 'JetBrains Mono', ui-monospace, monospace" font-size="13" font-weight="400" fill="#ffffff" fill-opacity=".62">The line being sung</text>
+</svg>
