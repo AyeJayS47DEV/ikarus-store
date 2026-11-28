@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="288" height="176" viewBox="0 0 288 176" role="img" aria-label="the Network speed panel item">
+  <!-- IKARUS — made by AyeJayS47 [IKARUS Software]: the preview picture of the Network speed panel item -->
+  <rect width="288" height="176" rx="24" fill="#06080d"/>
+  <rect x="1" y="1" width="286" height="174" rx="23" fill="none" stroke="#ffffff" stroke-opacity=".14" stroke-width="2"/>
+  <g font-family="Monocraft, 'JetBrains Mono', ui-monospace, monospace" fill="#ffffff">
+    <text x="28" y="54" font-size="30" font-weight="800">↓ 3.4 MB/s</text>
+    <text x="28" y="78" font-size="14" fill-opacity=".62">↑ 120 kB/s · peak 4.1 MB/s</text>
+  </g>
+  <path d="M28 128 L44 124 L60 126 L76 112 L92 104 L108 108 L124 118 L140 120 L156 98 L172 90 L188 94 L204 110 L220 118 L236 106 L252 100 L260 104" fill="none" stroke="#0a84ff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M28 134 L60 133 L92 130 L124 133 L156 128 L188 129 L220 133 L260 131" fill="none" stroke="#ffffff" stroke-opacity=".35" stroke-width="2" stroke-linejoin="round"/>
+  <text x="144" y="160" text-anchor="middle" font-family="Monocraft, 'JetBrains Mono', ui-monospace, monospace" font-size="13" fill="#ffffff" fill-opacity=".62">Down, up and the last minute</text>
+</svg>
