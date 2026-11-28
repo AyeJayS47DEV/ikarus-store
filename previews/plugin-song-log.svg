@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="288" height="176" viewBox="0 0 288 176" role="img" aria-label="the Song log plugin">
+  <!-- IKARUS — made by AyeJayS47 [IKARUS Software]: the preview picture of the Song log plugin -->
+  <rect width="288" height="176" rx="24" fill="#06080d"/>
+  <rect x="1" y="1" width="286" height="174" rx="23" fill="none" stroke="#ffffff" stroke-opacity=".14" stroke-width="2"/>
+  <rect x="28" y="22" width="36" height="36" rx="10" fill="#0a84ff" fill-opacity=".9"/>
+  <path d="M42 32 V48 M42 32 L52 30 V45" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="76" y="38" font-family="Monocraft, 'JetBrains Mono', ui-monospace, monospace" font-size="14" font-weight="700" fill="#ffffff">Neon Rain</text>
+  <text x="76" y="55" font-family="Monocraft, 'JetBrains Mono', ui-monospace, monospace" font-size="12" fill="#ffffff" fill-opacity=".62">Playing · Glass Hours</text>
+  <g font-family="Monocraft, 'JetBrains Mono', ui-monospace, monospace" font-size="12" fill="#ffffff">
+    <text x="28" y="88" fill-opacity=".86">Low Tide by Harbour</text><text x="260" y="88" text-anchor="end" fill-opacity=".62">14:02</text>
+    <text x="28" y="108" fill-opacity=".86">Static Bloom</text><text x="260" y="108" text-anchor="end" fill-opacity=".62">13:57</text>
+    <text x="28" y="128" fill-opacity=".86">Paper Moons by Vale</text><text x="260" y="128" text-anchor="end" fill-opacity=".62">Mon 21:40</text>
+  </g>
+  <text x="144" y="160" text-anchor="middle" font-family="Monocraft, 'JetBrains Mono', ui-monospace, monospace" font-size="13" fill="#ffffff" fill-opacity=".62">What was that song?</text>
+</svg>
