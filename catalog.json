@@ -1,188 +1,529 @@
 {
- "format": "ikarus-store-catalog/1",
- "about": "The IKARUS Store, made by AyeJayS47 [IKARUS Software]. Widgets, plugins and themes for IKARUS.",
- "items": [
-  {
-   "kind": "plugin",
-   "id": "hello-card",
-   "name": "Hello card",
-   "version": "1.0",
-   "author": "AyeJayS47",
-   "description": "A small Home card that says hello and shows what's playing. Copy it to start your own plugin.",
-   "url": "https://raw.githubusercontent.com/AyeJayS47DEV/ikarus-store/main/packages/plugins/hello-card-1.0.zip",
-   "sha256": "2160ed430d01b72fa4fbf00059c341fe9c88c3730dfbdb64350f335ccb769bf9",
-   "preview": "https://raw.githubusercontent.com/AyeJayS47DEV/ikarus-store/main/previews/plugin-hello-card.svg",
-   "permissions": [
-    "media"
-   ],
-   "sig": "OGMsg4kVPnBmQuUw7d1hMMYGfTCfQwp6rQ/UHl0UDKYi4NGFR0+GHKSICncIrl3VXfIcVohQgs8sq6xhuj32BA=="
-  },
-  {
-   "kind": "plugin",
-   "id": "now-playing",
-   "name": "Now playing",
-   "version": "1.0",
-   "author": "AyeJayS47",
-   "description": "A small Home card with the song, the artist and the album that is playing. It can also show each new song on the island.",
-   "url": "https://raw.githubusercontent.com/AyeJayS47DEV/ikarus-store/main/packages/plugins/now-playing-1.0.zip",
-   "sha256": "f40f861538915b061b3ecfa13fec0268cc917e3ef28df570e42fa7482bc363d7",
-   "preview": "https://raw.githubusercontent.com/AyeJayS47DEV/ikarus-store/main/previews/plugin-now-playing.svg",
-   "permissions": [
-    "media"
-   ],
-   "sig": "heaLdLxkLYnGhG+/zDrNT0Hp/puX6Hce96tcCKwh3JaAi37K0z9jrNeBi/sYcb2mpjraIOqRwwAoJa5t3FRSDw=="
-  },
-  {
-   "kind": "plugin",
-   "id": "pomodoro",
-   "name": "Pomodoro",
-   "version": "1.0",
-   "author": "AyeJayS47",
-   "description": "Focus for 25 minutes, then rest for 5. It adds a Home card, a countdown on the island and “pomodoro” in Spotlight.",
-   "url": "https://raw.githubusercontent.com/AyeJayS47DEV/ikarus-store/main/packages/plugins/pomodoro-1.0.zip",
-   "sha256": "6716af9f06993f36ca4471638e1c80830ead45b322d10d648b6452503a408618",
-   "preview": "https://raw.githubusercontent.com/AyeJayS47DEV/ikarus-store/main/previews/plugin-pomodoro.svg",
-   "permissions": [],
-   "sig": "Xg0Txff4B9LW5SEZXt/M/9twgPbtA6Rk37UtU8nMf44vssKKeCWkWq86VqJvlYN4TWIDaB4udRdrWDoLW7w0CA=="
-  },
-  {
-   "kind": "theme",
-   "id": "midnight-blue",
-   "name": "Midnight Blue Glass",
-   "version": "1.0",
-   "author": "AyeJayS47",
-   "description": "Deep blue glass for late evenings.",
-   "url": "https://raw.githubusercontent.com/AyeJayS47DEV/ikarus-store/main/packages/themes/midnight-blue-1.0.iktheme",
-   "sha256": "7da37acca675da045c024b1585b9b247119fa200b14396e2451326a94da3a569",
-   "preview": "https://raw.githubusercontent.com/AyeJayS47DEV/ikarus-store/main/previews/theme-midnight-blue.svg",
-   "tint": "#06122a",
-   "sig": "wIIAa2UY+hb71iFiqVUkTcngynOTFgU9Dvo4ixK2PL2U8jYexpW4KP1Lx8LCcjcXBNLX28EQpBaDOHkTM8xODQ=="
-  },
-  {
-   "kind": "widget",
-   "id": "battery",
-   "name": "Battery ring",
-   "version": "1.0",
-   "author": "AyeJayS47",
-   "description": "Your battery as a ring with the charge in the middle. It turns amber at 20% and shows when the charger is in.",
-   "url": "https://raw.githubusercontent.com/AyeJayS47DEV/ikarus-store/main/packages/widgets/battery-1.0.ikwidget",
-   "sha256": "9ac7f76c68692069e1f5ee48592258864722bdf24f4fce295663eaad38396910",
-   "preview": "https://raw.githubusercontent.com/AyeJayS47DEV/ikarus-store/main/previews/widget-battery.svg",
-   "surfaces": [
-    "dock",
-    "island",
-    "dashboard"
-   ],
-   "permissions": [
-    "files"
-   ],
-   "sig": "IoKDBtHOQZ6NlZvP0m1QDmD3mFUTLdw1ypeFVI4JsgF1Ef4eh66iPB/yoolbXz8HqK6sEmbUaEDizkMMpPSwBA=="
-  },
-  {
-   "kind": "widget",
-   "id": "calendar-today",
-   "name": "Today",
-   "version": "1.0",
-   "author": "AyeJayS47",
-   "description": "Today's events from IKARUS Calendar, with tomorrow's on a wide card. Tap an event to open it.",
-   "url": "https://raw.githubusercontent.com/AyeJayS47DEV/ikarus-store/main/packages/widgets/calendar-today-1.0.ikwidget",
-   "sha256": "1e057bcf40619bb5226cb3b3f755b6929a4bcb835bc16558662bffc75003afad",
-   "preview": "https://raw.githubusercontent.com/AyeJayS47DEV/ikarus-store/main/previews/widget-calendar-today.svg",
-   "surfaces": [
-    "dock",
-    "island",
-    "dashboard"
-   ],
-   "permissions": [
-    "calendar"
-   ],
-   "sig": "RTdQpa1cyxEqX1OMuxT7cgXhuHA/HWoBBWnYhM9v0gWCPlb/NSZvi14cYB+tNl/iBkNZlbsRPkwdbwxN1/4bBQ=="
-  },
-  {
-   "kind": "widget",
-   "id": "clock",
-   "name": "Clock",
-   "version": "1.0",
-   "author": "AyeJayS47",
-   "description": "The time, with the date on Home. Copy it to start your own widget.",
-   "url": "https://raw.githubusercontent.com/AyeJayS47DEV/ikarus-store/main/packages/widgets/clock-1.0.ikwidget",
-   "sha256": "f049f9fd0d37d671f319379ad46712ecfa538c95fca879e3448f7d1ca00dbeb4",
-   "preview": "https://raw.githubusercontent.com/AyeJayS47DEV/ikarus-store/main/previews/widget-clock.svg",
-   "surfaces": [
-    "dock",
-    "island",
-    "dashboard"
-   ],
-   "permissions": [],
-   "sig": "SbJQdUvYFCCVjl60gvcQInaJrACnyoyGgjurl+MdsehbtJOS+OCdvFvBufvnV7LtKq7Xcxwsw1YGFAsVkGk3CQ=="
-  },
-  {
-   "kind": "widget",
-   "id": "countdown",
-   "name": "Days until",
-   "version": "1.0",
-   "author": "AyeJayS47",
-   "description": "The days left until a date you choose. It counts to New Year until you set your own.",
-   "url": "https://raw.githubusercontent.com/AyeJayS47DEV/ikarus-store/main/packages/widgets/countdown-1.0.ikwidget",
-   "sha256": "f5320aa73e53958b0cc94a1b6535efcc26771e4f2ec82245c8ec6f6b934af40d",
-   "preview": "https://raw.githubusercontent.com/AyeJayS47DEV/ikarus-store/main/previews/widget-countdown.svg",
-   "surfaces": [
-    "dock",
-    "island",
-    "dashboard"
-   ],
-   "permissions": [],
-   "sig": "qKth36/ymLmu2T1L4Wjux6DJ9fTnp1LLvA5cGFEfG23TRqo5pdXt6RiV52Xv6f6Tmvhcek2hqp0ghvuXoS0yDw=="
-  },
-  {
-   "kind": "widget",
-   "id": "daily-quote",
-   "name": "Daily quote",
-   "version": "1.0",
-   "author": "AyeJayS47",
-   "description": "One short quote a day on Home. It works offline, and you can swap in your own lines.",
-   "url": "https://raw.githubusercontent.com/AyeJayS47DEV/ikarus-store/main/packages/widgets/daily-quote-1.0.ikwidget",
-   "sha256": "cc08001354fecab5b605ae4914c4514e64d7a84d1d7def0176ccff2d33048641",
-   "preview": "https://raw.githubusercontent.com/AyeJayS47DEV/ikarus-store/main/previews/widget-daily-quote.svg",
-   "surfaces": [
-    "dashboard"
-   ],
-   "permissions": [],
-   "sig": "B/e0A13hnZqQMntpi2JjW2eZ/HMy3G9rSZ8kzPyWjQV+vUIk4TV4qZPSlHjhAiPv91axdx2FeWJhqCFWHpafBw=="
-  },
-  {
-   "kind": "widget",
-   "id": "quick-note",
-   "name": "Quick note",
-   "version": "1.0",
-   "author": "AyeJayS47",
-   "description": "A small note on Home. Type in it and it is still there after a restart.",
-   "url": "https://raw.githubusercontent.com/AyeJayS47DEV/ikarus-store/main/packages/widgets/quick-note-1.0.ikwidget",
-   "sha256": "6844ffd1069973d626f0c8682188518c55aa4891dc06919dfce082ef65701b55",
-   "preview": "https://raw.githubusercontent.com/AyeJayS47DEV/ikarus-store/main/previews/widget-quick-note.svg",
-   "surfaces": [
-    "dashboard"
-   ],
-   "permissions": [],
-   "sig": "e0gLjXavi8V216UaV+czTLl5u+JRriNk2Ihg1PxyDhQ1u/UFWWlVPoyH+s7BkGHwWtTwLbuIcunlLTswXxN0Dw=="
-  },
-  {
-   "kind": "widget",
-   "id": "world-clock",
-   "name": "World clock",
-   "version": "1.0",
-   "author": "AyeJayS47",
-   "description": "The time in another city. Tap its dock key for the next city.",
-   "url": "https://raw.githubusercontent.com/AyeJayS47DEV/ikarus-store/main/packages/widgets/world-clock-1.0.ikwidget",
-   "sha256": "b5785e699545d8e3353dd288021a8b5bbf2d37da113d7ad1d4149df7809ae828",
-   "preview": "https://raw.githubusercontent.com/AyeJayS47DEV/ikarus-store/main/previews/widget-world-clock.svg",
-   "surfaces": [
-    "dock",
-    "island",
-    "dashboard"
-   ],
-   "permissions": [],
-   "sig": "IwWuB7xcF5APYsyhQQKqBDa0TdcL4xkxgE9GmB1t7OZvmyHYfHTAMZ92Em9+FcOqOdzUaqjxVnSJvw0xcxHxDA=="
-  }
- ]
+  "format": "ikarus-store-catalog/1",
+  "about": "The IKARUS Store, made by AyeJayS47 [IKARUS Software]. Widgets, plugins and themes for IKARUS.",
+  "items": [
+    {
+      "kind": "button",
+      "id": "hello-button",
+      "name": "Stopwatch",
+      "version": "2.0",
+      "author": "AyeJayS47",
+      "description": "A round key that starts a stopwatch with one tap and says how long it ran with the next.",
+      "url": "https://raw.githubusercontent.com/AyeJayS47DEV/ikarus-store/main/packages/buttons/hello-button-2.0.ikaddon",
+      "sha256": "18fcd33e51fb6f1fd5dbb0ee75a489262dfdf367ff5dc1a28cb9e1cfa21bdf0e",
+      "preview": "https://raw.githubusercontent.com/AyeJayS47DEV/ikarus-store/main/previews/button-hello-button.svg",
+      "permissions": [],
+      "places": [
+        "corner",
+        "beside",
+        "dock",
+        "free"
+      ],
+      "sig": "RWvDFH4KGrOsTZFFf3d4IjQ+0u0vbHqhWLTnQD8H1K6uRnM84qc9R9dli3fDzYxrJOR9znfoafWEcET5EIb/CA=="
+    },
+    {
+      "kind": "panel_item",
+      "id": "activity",
+      "name": "Current activity",
+      "version": "1.0",
+      "author": "AyeJayS47",
+      "description": "What you are doing now on the Magic Panel: the game, a call, the song or the app in front.",
+      "url": "https://raw.githubusercontent.com/AyeJayS47DEV/ikarus-store/main/packages/panel_items/activity-1.0.ikaddon",
+      "sha256": "126d5e7446049bc0c4d286ecaabb62f9c67dce2a662637b9b262727d508bd6f2",
+      "preview": "https://raw.githubusercontent.com/AyeJayS47DEV/ikarus-store/main/previews/panel_item-activity.svg",
+      "permissions": [
+        "media",
+        "activity"
+      ],
+      "places": [
+        "panel",
+        "dock",
+        "island"
+      ],
+      "sizes": [
+        "m"
+      ],
+      "sig": "b+rGyt7BN7LcqvS4sPbmtiCb+z9QCaU8HL8t54fCqxZ3b7pkaBW7qjW+06VhVRK+2jNyvmEMyP2E8ZupcrFEBg=="
+    },
+    {
+      "kind": "panel_item",
+      "id": "album-scroll",
+      "name": "Album scroll",
+      "version": "1.0",
+      "author": "AyeJayS47",
+      "description": "Your albums as covers in the Magic Dock's carousel. A click plays one in IKARUS Music; rest on a cover to pick a song.",
+      "url": "https://raw.githubusercontent.com/AyeJayS47DEV/ikarus-store/main/packages/panel_items/album-scroll-1.0.ikaddon",
+      "sha256": "1bc15bd51d888a55364038e1a71bf0572259a4cc7a8604742bb1be7136040f39",
+      "preview": "https://raw.githubusercontent.com/AyeJayS47DEV/ikarus-store/main/previews/panel_item-album-scroll.svg",
+      "permissions": [
+        "media"
+      ],
+      "places": [
+        "panel",
+        "dock"
+      ],
+      "sizes": [
+        "w"
+      ],
+      "sig": "70uEbHg4tfcVuYP9xQiuHSeNQefTs2P2sRa7zBmoVr4JtVXwTHOsjsIX3t25wFJ2XrBCE8wyZdmw8FOUDvvXDQ=="
+    },
+    {
+      "kind": "panel_item",
+      "id": "claude-code",
+      "name": "Claude Code",
+      "version": "1.0",
+      "author": "AyeJayS47",
+      "description": "Your Claude Code sessions, working or waiting, and your usage at a glance. A click opens the Now tab of the Hub.",
+      "url": "https://raw.githubusercontent.com/AyeJayS47DEV/ikarus-store/main/packages/panel_items/claude-code-1.0.ikaddon",
+      "sha256": "59b2943cca08e618c766d988b4248f8787a3b0b5dc9692d4b5dfe8f81a145053",
+      "preview": "https://raw.githubusercontent.com/AyeJayS47DEV/ikarus-store/main/previews/panel_item-claude-code.svg",
+      "permissions": [
+        "activity"
+      ],
+      "places": [
+        "panel",
+        "dock",
+        "island"
+      ],
+      "sizes": [
+        "m"
+      ],
+      "sig": "ga9xRhMgfBZhmbhuoaz2clx8psDoalTUnhqdWSp/AIo0E2TmzWaT2eQ4qc0GDktcmVeJ9OzQmWzVI3X5kzfcCA=="
+    },
+    {
+      "kind": "panel_item",
+      "id": "lyrics-line",
+      "name": "Lyrics line",
+      "version": "1.0",
+      "author": "AyeJayS47",
+      "description": "The line being sung on the Magic Panel, filling as it is sung. It reads the same lyrics as the desktop lyrics.",
+      "url": "https://raw.githubusercontent.com/AyeJayS47DEV/ikarus-store/main/packages/panel_items/lyrics-line-1.0.ikaddon",
+      "sha256": "1ca213079e2358e62910546231ed19b1da487a9a7fca5bd7e38e61da5796d3e1",
+      "preview": "https://raw.githubusercontent.com/AyeJayS47DEV/ikarus-store/main/previews/panel_item-lyrics-line.svg",
+      "permissions": [
+        "media"
+      ],
+      "places": [
+        "panel",
+        "dock",
+        "island"
+      ],
+      "sizes": [
+        "w"
+      ],
+      "sig": "7d6EToY78lgMfAFO7/mbl1h9JaaJeq/iY9djRJ6AMZQkpUUudEm9aZJt/5xvF6pNFEXJv6fW5fh6IS2u8zM4Cg=="
+    },
+    {
+      "kind": "panel_item",
+      "id": "net-speed",
+      "name": "Network speed",
+      "version": "2.0",
+      "author": "AyeJayS47",
+      "description": "Your download and upload speed right now with a line of the last minute, read from this PC's own counters.",
+      "url": "https://raw.githubusercontent.com/AyeJayS47DEV/ikarus-store/main/packages/panel_items/net-speed-2.0.ikaddon",
+      "sha256": "61ecbfceb24b91743a954942b37dc3d20567c30c88db9a0fbaf66d4149f0a96d",
+      "preview": "https://raw.githubusercontent.com/AyeJayS47DEV/ikarus-store/main/previews/panel_item-net-speed.svg",
+      "permissions": [
+        "files"
+      ],
+      "places": [
+        "panel",
+        "dock",
+        "island",
+        "dashboard"
+      ],
+      "sizes": [
+        "s",
+        "m",
+        "w"
+      ],
+      "sig": "Sh41I+pxnkCsU1CGJG1lv3XuRZqdKJhX7Sg1q9V6Tb5O8d/0rNo4LLTKnu+zDooua9FyEyWyb15SktkFMIYIAw=="
+    },
+    {
+      "kind": "panel_item",
+      "id": "next-event",
+      "name": "Next event",
+      "version": "2.0",
+      "author": "AyeJayS47",
+      "description": "A countdown to the next event in IKARUS Calendar, on the Magic Panel, the dock, the island or Home.",
+      "url": "https://raw.githubusercontent.com/AyeJayS47DEV/ikarus-store/main/packages/panel_items/next-event-2.0.ikaddon",
+      "sha256": "97e7cece0d6a601c9f024d3e372128edb72f445737bfb4d863137863f0180ab8",
+      "preview": "https://raw.githubusercontent.com/AyeJayS47DEV/ikarus-store/main/previews/panel_item-next-event.svg",
+      "permissions": [
+        "calendar"
+      ],
+      "places": [
+        "panel",
+        "dock",
+        "island",
+        "dashboard"
+      ],
+      "sizes": [
+        "s",
+        "m",
+        "w"
+      ],
+      "sig": "f97Mb4cimI0fQVzdRU2riY3K1vy7CnPK2ms9AUvSmtTYaBUoaDvDsx47czBu1PACgDXiXAQu2GXZpfKXgQiGBg=="
+    },
+    {
+      "kind": "panel_item",
+      "id": "now-playing",
+      "name": "Now playing",
+      "version": "1.0",
+      "author": "AyeJayS47",
+      "description": "The song's cover and title on the Magic Panel, with play, pause and skip.",
+      "url": "https://raw.githubusercontent.com/AyeJayS47DEV/ikarus-store/main/packages/panel_items/now-playing-1.0.ikaddon",
+      "sha256": "4814a932030f59bca4d0bc5c5cb3b25c7483d099ad72eef4b0c7fadd08578866",
+      "preview": "https://raw.githubusercontent.com/AyeJayS47DEV/ikarus-store/main/previews/panel_item-now-playing.svg",
+      "permissions": [
+        "media"
+      ],
+      "places": [
+        "panel",
+        "dock",
+        "island"
+      ],
+      "sizes": [
+        "w"
+      ],
+      "sig": "Ygfh3HGjQ7oWkh74ioKgkUSvFqf1qPJj3V1PcFPuM0MPxBGo5M7TSYMTqmjvCPCYp8UWTm+AIsDBv91Ny7QiCw=="
+    },
+    {
+      "kind": "panel_item",
+      "id": "orb",
+      "name": "IKARUS orb",
+      "version": "1.0",
+      "author": "AyeJayS47",
+      "description": "The orb as a key. It shows when IKARUS listens, thinks or speaks, and a click talks to him.",
+      "url": "https://raw.githubusercontent.com/AyeJayS47DEV/ikarus-store/main/packages/panel_items/orb-1.0.ikaddon",
+      "sha256": "4a4cf8547a41c6f640db7cefefe7ce2e035bb2d19fc67c650d7e2f6ef20efe31",
+      "preview": "https://raw.githubusercontent.com/AyeJayS47DEV/ikarus-store/main/previews/panel_item-orb.svg",
+      "permissions": [
+        "voice"
+      ],
+      "places": [
+        "panel",
+        "dock",
+        "island"
+      ],
+      "sizes": [
+        "s"
+      ],
+      "sig": "GYkfVD9zwzBRrc2LE86thrRJ5B209GBETdYe7gUGO2NDCswA2F1tDHEk8mU63JFcqycYCcX1prKIFLP7OSRlCw=="
+    },
+    {
+      "kind": "panel_item",
+      "id": "system-monitor",
+      "name": "System rings",
+      "version": "2.0",
+      "author": "AyeJayS47",
+      "description": "How busy the processor, the memory and the graphics chip are, as small rings with their numbers.",
+      "url": "https://raw.githubusercontent.com/AyeJayS47DEV/ikarus-store/main/packages/panel_items/system-monitor-2.0.ikaddon",
+      "sha256": "e6d5bc469a6070f38204241b254b85e42fd91736fcd5e271688eb8357fa3aae0",
+      "preview": "https://raw.githubusercontent.com/AyeJayS47DEV/ikarus-store/main/previews/panel_item-system-monitor.svg",
+      "permissions": [
+        "files"
+      ],
+      "places": [
+        "panel",
+        "dock",
+        "island",
+        "dashboard"
+      ],
+      "sizes": [
+        "s",
+        "m",
+        "w"
+      ],
+      "sig": "JMp8K6pKw+IS6RVMZ94J41XSBpPV9PSqYPRaB3IUrPznLrbhkWbhcmTzCgzB5BmO0bmFR4ektDi1zLgQUC0zCA=="
+    },
+    {
+      "kind": "panel_item",
+      "id": "vinyl",
+      "name": "Spinning vinyl",
+      "version": "1.0",
+      "author": "AyeJayS47",
+      "description": "The song's cover as a record that turns while music plays. A click plays or pauses.",
+      "url": "https://raw.githubusercontent.com/AyeJayS47DEV/ikarus-store/main/packages/panel_items/vinyl-1.0.ikaddon",
+      "sha256": "d8b02d27e0e7e69519a29cf7e236de20010e68e2c10b0c33ada7ba29fee29051",
+      "preview": "https://raw.githubusercontent.com/AyeJayS47DEV/ikarus-store/main/previews/panel_item-vinyl.svg",
+      "permissions": [
+        "media"
+      ],
+      "places": [
+        "panel",
+        "dock",
+        "island"
+      ],
+      "sizes": [
+        "s"
+      ],
+      "sig": "LO4QoHGgnfMSsSAFwKUZed8VLI8RlpGXNpnJAw/A/CCyc2uFWeH+is+TBBwGFGCc79WPfVWaD9L1PrHZGv97DA=="
+    },
+    {
+      "kind": "plugin",
+      "id": "eye-breaks",
+      "name": "Eye breaks",
+      "version": "2.0",
+      "author": "AyeJayS47",
+      "description": "Every 20 minutes the island asks you to look far away for 20 seconds, and it waits while you play a game.",
+      "url": "https://raw.githubusercontent.com/AyeJayS47DEV/ikarus-store/main/packages/plugins/eye-breaks-2.0.ikaddon",
+      "sha256": "01f8860aff6d21a2c2728a12bf3c7c1a648b16150cb36d674e93573b7d420ee9",
+      "preview": "https://raw.githubusercontent.com/AyeJayS47DEV/ikarus-store/main/previews/plugin-eye-breaks.svg",
+      "permissions": [],
+      "sig": "VYS7vkVc3/vUxgfLY9h3U1sLaIKH3uQVSQsesctZYVWXciIGQ5ijOQ2QJJhMzeRdWM10W3BLHXXp+ODOn9w7CQ=="
+    },
+    {
+      "kind": "plugin",
+      "id": "hello-card",
+      "name": "Hello card",
+      "version": "2.0",
+      "author": "AyeJayS47",
+      "description": "A small Home card that greets you for the time of day, says the date and shows what's playing.",
+      "url": "https://raw.githubusercontent.com/AyeJayS47DEV/ikarus-store/main/packages/plugins/hello-card-2.0.ikaddon",
+      "sha256": "9e47049e9efaaa88b17a926dbf105aab84502773c514803290c44adea0ee8926",
+      "preview": "https://raw.githubusercontent.com/AyeJayS47DEV/ikarus-store/main/previews/plugin-hello-card.svg",
+      "permissions": [
+        "media"
+      ],
+      "sig": "11q41Pi4RCcAowf1FRvEVmtZaUWCcGyHKFPapQXtC91u0bOL/1c4ZD1CkkAYY2Vx4PXgou9p+mJ94DxQZiUZDA=="
+    },
+    {
+      "kind": "plugin",
+      "id": "song-log",
+      "name": "Song log",
+      "version": "2.0",
+      "author": "AyeJayS47",
+      "description": "The song playing now and the last 50 you played, on a Home card and in Spotlight when you type songs, kept only on this PC.",
+      "url": "https://raw.githubusercontent.com/AyeJayS47DEV/ikarus-store/main/packages/plugins/song-log-2.0.ikaddon",
+      "sha256": "9c7cf528101f916d830f0418c4f60a441091a60f79b11e8c88042058af7ece2d",
+      "preview": "https://raw.githubusercontent.com/AyeJayS47DEV/ikarus-store/main/previews/plugin-song-log.svg",
+      "permissions": [
+        "media"
+      ],
+      "sig": "p0vRfnzYxEsGbW2zYrPeLZeWqhFDEpVTyr5IpDIXwxrXCStkkDazD6Pqs6Tm8+lcVOqNHbBNLWPnT8oBNFbGCg=="
+    },
+    {
+      "kind": "theme",
+      "id": "arctic",
+      "name": "Arctic Glass",
+      "version": "2.0",
+      "author": "AyeJayS47",
+      "description": "Cold glacier blue glass, clear and calm, with ice white text.",
+      "url": "https://raw.githubusercontent.com/AyeJayS47DEV/ikarus-store/main/packages/themes/arctic-2.0.iktheme",
+      "sha256": "8e4339ae8204c1618df8f90621a98072a5d315a2fbc6d4b5397ef4595d7b14d5",
+      "preview": "https://raw.githubusercontent.com/AyeJayS47DEV/ikarus-store/main/previews/theme-arctic.svg",
+      "tint": "#0f3a52",
+      "sig": "nOToobpWuiaRdDjbkQCWC+n2b/ato2b9o7Rt2wIu56Row+rlR+jghD/bxwKMHQ9Lp0s2GOz8mVS02bLpEAlZDA=="
+    },
+    {
+      "kind": "theme",
+      "id": "dusk",
+      "name": "IKARUS Dusk",
+      "version": "2.0",
+      "author": "AyeJayS47",
+      "description": "Slate glass that fades from a soft grey blue into deep indigo, like the sky after sunset.",
+      "url": "https://raw.githubusercontent.com/AyeJayS47DEV/ikarus-store/main/packages/themes/dusk-2.0.iktheme",
+      "sha256": "8e1914da6aead0e209cef6e850046a1068bafb119a1245944a2b6f360c8d2194",
+      "preview": "https://raw.githubusercontent.com/AyeJayS47DEV/ikarus-store/main/previews/theme-dusk.svg",
+      "tint": "#23253a",
+      "sig": "jVQpZCU5PwgME5sg1TEXj91IHSnVhMgMrEsK2yK6RL+7gnkSI4DPOAjyKyCOR3SkrTNvcCyZ0TuQhcyUQ37jDg=="
+    },
+    {
+      "kind": "theme",
+      "id": "midnight-blue",
+      "name": "Midnight Blue Glass",
+      "version": "2.0",
+      "author": "AyeJayS47",
+      "description": "Deep blue glass for late evenings.",
+      "url": "https://raw.githubusercontent.com/AyeJayS47DEV/ikarus-store/main/packages/themes/midnight-blue-2.0.iktheme",
+      "sha256": "5836ce7b887d9d24a323df23c277c791d2abb28f8d7b7cab26b1800b7c42aa98",
+      "preview": "https://raw.githubusercontent.com/AyeJayS47DEV/ikarus-store/main/previews/theme-midnight-blue.svg",
+      "tint": "#06122a",
+      "sig": "UlIHcVqF8TOycZm6l2wYrRjAgxwJIbq+ZjYU+j6/XwX7oL7nKDWpjLC41D2bQQ9TglCV/9/QcM7aT6V/5UtODQ=="
+    },
+    {
+      "kind": "widget",
+      "id": "battery",
+      "name": "Battery ring",
+      "version": "2.0",
+      "author": "AyeJayS47",
+      "description": "Your battery as a ring with the charge inside and how long it lasts, lit while it charges or runs low.",
+      "url": "https://raw.githubusercontent.com/AyeJayS47DEV/ikarus-store/main/packages/widgets/battery-2.0.ikaddon",
+      "sha256": "f76cad176405b0624a584175f3c46bd743c2088f9867cdc3507163cf2ea9ad12",
+      "preview": "https://raw.githubusercontent.com/AyeJayS47DEV/ikarus-store/main/previews/widget-battery.svg",
+      "permissions": [
+        "files"
+      ],
+      "surfaces": [
+        "dock",
+        "island",
+        "dashboard"
+      ],
+      "sig": "geXGUOCiZOh3XVtv1jWGQIKzquAcvqRXypuMeUG4CMo0W2s2HEli1gteh1NAOxYmzuETrtBZctaLjBG3movfAA=="
+    },
+    {
+      "kind": "widget",
+      "id": "battery-health",
+      "name": "Battery health",
+      "version": "2.0",
+      "author": "AyeJayS47",
+      "description": "How much of its first capacity your battery still holds, with its charge cycles, read from this PC's own battery.",
+      "url": "https://raw.githubusercontent.com/AyeJayS47DEV/ikarus-store/main/packages/widgets/battery-health-2.0.ikaddon",
+      "sha256": "12ebdc6fce2c2b074a220c13ffd1216a7ad40650c3ff28f122a1b8c25b31cd6c",
+      "preview": "https://raw.githubusercontent.com/AyeJayS47DEV/ikarus-store/main/previews/widget-battery-health.svg",
+      "permissions": [
+        "files"
+      ],
+      "surfaces": [
+        "dock",
+        "island",
+        "dashboard"
+      ],
+      "sig": "T0UK03qQmag8DZDLZrxGQqqbY8pEM+Xqha08gJ6M5kDemnND7OFvdGcuiNSVAi8UvSK/Ri4NLn0I0OZSw/H8CQ=="
+    },
+    {
+      "kind": "widget",
+      "id": "calendar-today",
+      "name": "Today",
+      "version": "2.0",
+      "author": "AyeJayS47",
+      "description": "Today's events from IKARUS Calendar as rows you tap to open, with tomorrow on a wide card.",
+      "url": "https://raw.githubusercontent.com/AyeJayS47DEV/ikarus-store/main/packages/widgets/calendar-today-2.0.ikaddon",
+      "sha256": "d9da42f21ed306025f48f15a31001ae62087092315d78a0cd15bb32a9b8480a6",
+      "preview": "https://raw.githubusercontent.com/AyeJayS47DEV/ikarus-store/main/previews/widget-calendar-today.svg",
+      "permissions": [
+        "calendar"
+      ],
+      "surfaces": [
+        "dock",
+        "island",
+        "dashboard"
+      ],
+      "sig": "LcrohCHd72O+HyJlu0jCfKdiSvfQCiejM+esIzqTKlyue7+IzSiZel2ASeEaPxrfRnjZeRSy7q1TOEGpeeMKBg=="
+    },
+    {
+      "kind": "widget",
+      "id": "clock",
+      "name": "Clock",
+      "version": "2.0",
+      "author": "AyeJayS47",
+      "description": "The time as split-flap digits, in 12 or 24 hours, with the date and the week on Home.",
+      "url": "https://raw.githubusercontent.com/AyeJayS47DEV/ikarus-store/main/packages/widgets/clock-2.0.ikaddon",
+      "sha256": "31a6c33d5b6d7b85e8d328a95f3b9fe6b49e75c754c76712a822a79b4f9c36ff",
+      "preview": "https://raw.githubusercontent.com/AyeJayS47DEV/ikarus-store/main/previews/widget-clock.svg",
+      "permissions": [],
+      "surfaces": [
+        "dock",
+        "island",
+        "dashboard"
+      ],
+      "sig": "jD+GeSDv9k46WxqSBZojNd7PshMu853t23Hv/UzecltuoKw9XDzlSJmY+rUe3zYDKr5kylnkZuMc0fd/i3FCAg=="
+    },
+    {
+      "kind": "widget",
+      "id": "countdown",
+      "name": "Days until",
+      "version": "2.0",
+      "author": "AyeJayS47",
+      "description": "The days left until a date you pick, counting to New Year until you set your own.",
+      "url": "https://raw.githubusercontent.com/AyeJayS47DEV/ikarus-store/main/packages/widgets/countdown-2.0.ikaddon",
+      "sha256": "0f5143bb6ab3e476bcc0664a9ecf0d47da0fab7a1a2ccb831c04f27b59e387bf",
+      "preview": "https://raw.githubusercontent.com/AyeJayS47DEV/ikarus-store/main/previews/widget-countdown.svg",
+      "permissions": [],
+      "surfaces": [
+        "dock",
+        "island",
+        "dashboard"
+      ],
+      "sig": "z/uU8/JNj5XTtSwX+P+uY27lFrCfUEdO/7f0CBJMrg4M2F2BFEdQjbuOafUcBVNKzf1A7Ohpsr7maJwpJJ9RDw=="
+    },
+    {
+      "kind": "widget",
+      "id": "daily-quote",
+      "name": "Daily quote",
+      "version": "2.0",
+      "author": "AyeJayS47",
+      "description": "One short line a day on Home from a list that comes with it, offline, with room for your own.",
+      "url": "https://raw.githubusercontent.com/AyeJayS47DEV/ikarus-store/main/packages/widgets/daily-quote-2.0.ikaddon",
+      "sha256": "9ba286128bb5f4e3c6d1be5136f4a9b3be8ceb9853b0ecba454a26682109600d",
+      "preview": "https://raw.githubusercontent.com/AyeJayS47DEV/ikarus-store/main/previews/widget-daily-quote.svg",
+      "permissions": [],
+      "surfaces": [
+        "dashboard"
+      ],
+      "sig": "wZ5pW+enqfKREs0qsOeQDzDNtLyGYJLou7GxqfU103UfQEO2TACrtCQ7QVDYxvkchZiTcBvX3Xwv31y9ahjQDw=="
+    },
+    {
+      "kind": "widget",
+      "id": "folders",
+      "name": "Folders",
+      "version": "2.0",
+      "author": "AyeJayS47",
+      "description": "The folders you open most, one tap away in your file manager, starting with Downloads, Documents and Pictures.",
+      "url": "https://raw.githubusercontent.com/AyeJayS47DEV/ikarus-store/main/packages/widgets/folders-2.0.ikaddon",
+      "sha256": "98140dd90a378a2d063d031ccaa0446d01f56af8582dc6da5ca2b82bfe6241ad",
+      "preview": "https://raw.githubusercontent.com/AyeJayS47DEV/ikarus-store/main/previews/widget-folders.svg",
+      "permissions": [
+        "files"
+      ],
+      "surfaces": [
+        "dock",
+        "dashboard"
+      ],
+      "sig": "MDMufww3GJ8WYvkvFALe93Caw+Qq+q1EFQPulMfc2xekjGa8jhdcqFuZ9734tkTQvIWv9anID52PK3HIX54nAw=="
+    },
+    {
+      "kind": "widget",
+      "id": "quick-note",
+      "name": "Quick note",
+      "version": "2.0",
+      "author": "AyeJayS47",
+      "description": "A note on Home you type straight into, kept as you write and still there after a restart.",
+      "url": "https://raw.githubusercontent.com/AyeJayS47DEV/ikarus-store/main/packages/widgets/quick-note-2.0.ikaddon",
+      "sha256": "f4ae8be52465b93eb9a4a652a5000e5984e4d9e6d487bffd88dc80ae74757e8f",
+      "preview": "https://raw.githubusercontent.com/AyeJayS47DEV/ikarus-store/main/previews/widget-quick-note.svg",
+      "permissions": [],
+      "surfaces": [
+        "dashboard"
+      ],
+      "sig": "JGmAz3ric5srGCHZY+FwRW10e+XDeZBMUMJ4V6NN5diWS5FhsfW/s+tGkmFT3zuz5Zoyf3/fZzTvQjXHS02oDw=="
+    },
+    {
+      "kind": "widget",
+      "id": "streak",
+      "name": "Streak",
+      "version": "2.0",
+      "author": "AyeJayS47",
+      "description": "One habit you tick off each day, how many days in a row you have kept it and your best run.",
+      "url": "https://raw.githubusercontent.com/AyeJayS47DEV/ikarus-store/main/packages/widgets/streak-2.0.ikaddon",
+      "sha256": "74151c01363045a7d1ea276c8424a69c6ed582f242a3f3e409bb6548c38eda17",
+      "preview": "https://raw.githubusercontent.com/AyeJayS47DEV/ikarus-store/main/previews/widget-streak.svg",
+      "permissions": [],
+      "surfaces": [
+        "dock",
+        "island",
+        "dashboard"
+      ],
+      "sig": "DcNoqVuXdunm0Fh6VP9SF7xlFpsiuWedtTQ0sdR6LskXzTc9gFxkbvtbTHYBKvEqStD4QBoGbpMp9bdWpCseDg=="
+    },
+    {
+      "kind": "widget",
+      "id": "world-clock",
+      "name": "World clock",
+      "version": "2.0",
+      "author": "AyeJayS47",
+      "description": "The time in the cities you pick, with how far ahead or behind they are and whether it is already tomorrow there.",
+      "url": "https://raw.githubusercontent.com/AyeJayS47DEV/ikarus-store/main/packages/widgets/world-clock-2.0.ikaddon",
+      "sha256": "d2462a0fe6adcbbdd40cc171f084e50db4f93e4c7977c7de8e749a8236e82835",
+      "preview": "https://raw.githubusercontent.com/AyeJayS47DEV/ikarus-store/main/previews/widget-world-clock.svg",
+      "permissions": [],
+      "surfaces": [
+        "dock",
+        "island",
+        "dashboard"
+      ],
+      "sig": "wGGK6IwGdPw4vd4EdauVNWe2exM9jn1aIehkKcd+xNxZD94LYJ7HnPLoOhY3eBVcv+c37eDixaAJhtCMBU7GBw=="
+    }
+  ]
 }
