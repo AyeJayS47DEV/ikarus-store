@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="288" height="176" viewBox="0 0 288 176" role="img" aria-label="the Current activity panel item">
+  <!-- IKARUS — made by AyeJayS47 [IKARUS Software]: the preview picture of the Current activity panel item -->
+  <rect width="288" height="176" rx="24" fill="#06080d"/>
+  <rect x="1" y="1" width="286" height="174" rx="23" fill="none" stroke="#ffffff" stroke-opacity=".14" stroke-width="2"/>
+  <rect x="44" y="50" width="200" height="56" rx="28" fill="#ffffff" fill-opacity=".07"/>
+  <rect x="44.5" y="50.5" width="199" height="55" rx="27.5" fill="none" stroke="#ffffff" stroke-opacity=".18"/>
+  <rect x="58" y="64" width="40" height="28" rx="14" fill="#0a84ff"/>
+  <rect x="66" y="76" width="10" height="4" rx="1" fill="#06080d"/><rect x="69" y="73" width="4" height="10" rx="1" fill="#06080d"/>
+  <circle cx="87" cy="75" r="2.5" fill="#06080d"/><circle cx="91" cy="81" r="2.5" fill="#06080d"/>
+  <text x="110" y="75" text-anchor="start" font-family="Monocraft, 'JetBrains Mono', ui-monospace, monospace" font-size="12" font-weight="400" fill="#ffffff" fill-opacity=".62">Playing</text>
+  <text x="110" y="94" text-anchor="start" font-family="Monocraft, 'JetBrains Mono', ui-monospace, monospace" font-size="15" font-weight="700" fill="#ffffff" fill-opacity="1">Hades II</text>
+  <text x="144" y="156" text-anchor="middle" font-family="Monocraft, 'JetBrains Mono', ui-monospace, monospace" font-size="13" font-weight="400" fill="#ffffff" fill-opacity=".62">The game, a call or the song</text>
+</svg>
