@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="288" height="176" viewBox="0 0 288 176" role="img" aria-label="the Now playing panel item">
+  <!-- IKARUS — made by AyeJayS47 [IKARUS Software]: the preview picture of the Now playing panel item -->
+  <rect width="288" height="176" rx="24" fill="#06080d"/>
+  <rect x="1" y="1" width="286" height="174" rx="23" fill="none" stroke="#ffffff" stroke-opacity=".14" stroke-width="2"/>
+  <rect x="20" y="46" width="248" height="64" rx="32" fill="#ffffff" fill-opacity=".07"/>
+  <rect x="20.5" y="46.5" width="247" height="63" rx="31.5" fill="none" stroke="#ffffff" stroke-opacity=".18"/>
+  <rect x="28" y="54" width="48" height="48" rx="12" fill="#0a84ff"/>
+  <circle cx="52" cy="78" r="9" fill="#06080d" fill-opacity=".55"/>
+  <text x="88" y="74" text-anchor="start" font-family="Monocraft, 'JetBrains Mono', ui-monospace, monospace" font-size="14" font-weight="700" fill="#ffffff" fill-opacity="1">Outro</text>
+  <text x="88" y="93" text-anchor="start" font-family="Monocraft, 'JetBrains Mono', ui-monospace, monospace" font-size="12" font-weight="400" fill="#ffffff" fill-opacity=".62">M83</text>
+  <rect x="206" y="70" width="4" height="16" rx="1.5" fill="#ffffff"/><rect x="214" y="70" width="4" height="16" rx="1.5" fill="#ffffff"/>
+  <path d="M232 70 L244 78 L232 86 Z" fill="#ffffff" fill-opacity=".8"/><rect x="245" y="70" width="3" height="16" rx="1.5" fill="#ffffff" fill-opacity=".8"/>
+  <text x="144" y="156" text-anchor="middle" font-family="Monocraft, 'JetBrains Mono', ui-monospace, monospace" font-size="13" font-weight="400" fill="#ffffff" fill-opacity=".62">Play, pause and skip</text>
+</svg>
