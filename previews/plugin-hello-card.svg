@@ -1,11 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="288" height="176" viewBox="0 0 288 176" role="img" aria-label="the Hello card plugin">
   <!-- IKARUS — made by AyeJayS47 [IKARUS Software]: the preview picture of the Hello card plugin -->
-  <defs>
-    <radialGradient id="glow" cx=".9" cy="0" r=".9"><stop offset="0" stop-color="#0a84ff" stop-opacity=".34"/><stop offset="1" stop-color="#0a84ff" stop-opacity="0"/></radialGradient>
-    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5ac8fa" stop-opacity=".55"/><stop offset=".5" stop-color="#0a84ff" stop-opacity=".12"/><stop offset="1" stop-color="#000000" stop-opacity=".4"/></linearGradient>
-  </defs>
-  <rect width="288" height="176" rx="30" fill="#06080d"/>
-  <rect width="288" height="176" rx="30" fill="url(#glow)"/>
-  <rect x="1" y="1" width="286" height="174" rx="29" fill="none" stroke="url(#rim)" stroke-width="2"/>
-  <text x="144" y="84" text-anchor="middle" font-family="Monocraft, 'JetBrains Mono', ui-monospace, monospace" font-size="30" font-weight="700" fill="#ffffff" fill-opacity="1.0">Good evening</text><text x="144" y="122" text-anchor="middle" font-family="Monocraft, 'JetBrains Mono', ui-monospace, monospace" font-size="16" font-weight="400" fill="#ffffff" fill-opacity="0.62">♪ Blue Monday</text>
+  <rect width="288" height="176" rx="24" fill="#06080d"/>
+  <rect x="1" y="1" width="286" height="174" rx="23" fill="none" stroke="#ffffff" stroke-opacity=".14" stroke-width="2"/>
+  <circle cx="48" cy="50" r="9" fill="none" stroke="#0a84ff" stroke-width="3"/>
+  <g stroke="#0a84ff" stroke-width="2.5" stroke-linecap="round">
+    <path d="M48 33 V36 M48 64 V67 M31 50 H34 M62 50 H65 M36 38 L38 40 M58 60 L60 62 M36 62 L38 60 M58 40 L60 38"/>
+  </g>
+  <text x="76" y="57" font-family="Monocraft, 'JetBrains Mono', ui-monospace, monospace" font-size="19" font-weight="800" fill="#ffffff">Good morning, sir</text>
+  <text x="32" y="96" font-family="Monocraft, 'JetBrains Mono', ui-monospace, monospace" font-size="13" fill="#ffffff" fill-opacity=".62">Monday 23 November</text>
+  <text x="32" y="118" font-family="Monocraft, 'JetBrains Mono', ui-monospace, monospace" font-size="13" fill="#ffffff" fill-opacity=".62">♪ Neon Rain — Glass Hours</text>
+  <text x="144" y="158" text-anchor="middle" font-family="Monocraft, 'JetBrains Mono', ui-monospace, monospace" font-size="13" fill="#ffffff" fill-opacity=".62">Copy it to start your own</text>
 </svg>
