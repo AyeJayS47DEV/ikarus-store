@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="288" height="176" viewBox="0 0 288 176" role="img" aria-label="the Stopwatch button">
+  <!-- IKARUS — made by AyeJayS47 [IKARUS Software]: the preview picture of the Stopwatch button -->
+  <rect width="288" height="176" rx="24" fill="#06080d"/>
+  <rect x="1" y="1" width="286" height="174" rx="23" fill="none" stroke="#ffffff" stroke-opacity=".14" stroke-width="2"/>
+  <circle cx="82" cy="80" r="34" fill="#0a84ff" fill-opacity=".9"/>
+  <circle cx="82" cy="83" r="15" fill="none" stroke="#ffffff" stroke-width="3"/>
+  <path d="M82 83 V74 M78 63 H86 M82 63 V68" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+  <rect x="136" y="56" width="128" height="48" rx="24" fill="#ffffff" fill-opacity=".07" stroke="#ffffff" stroke-opacity=".18"/>
+  <text x="200" y="77" text-anchor="middle" font-family="Monocraft, 'JetBrains Mono', ui-monospace, monospace" font-size="12" fill="#ffffff" fill-opacity=".62">Stopwatch</text>
+  <text x="200" y="95" text-anchor="middle" font-family="Monocraft, 'JetBrains Mono', ui-monospace, monospace" font-size="14" font-weight="700" fill="#ffffff">1 min 05 s</text>
+  <text x="144" y="156" text-anchor="middle" font-family="Monocraft, 'JetBrains Mono', ui-monospace, monospace" font-size="13" fill="#ffffff" fill-opacity=".62">Tap to start, tap to stop</text>
+</svg>
