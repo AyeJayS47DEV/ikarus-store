@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="288" height="176" viewBox="0 0 288 176" role="img" aria-label="the Eye breaks plugin">
+  <!-- IKARUS — made by AyeJayS47 [IKARUS Software]: the preview picture of the Eye breaks plugin -->
+  <rect width="288" height="176" rx="24" fill="#06080d"/>
+  <rect x="1" y="1" width="286" height="174" rx="23" fill="none" stroke="#ffffff" stroke-opacity=".14" stroke-width="2"/>
+  <rect x="44" y="26" width="200" height="40" rx="20" fill="#ffffff" fill-opacity=".07" stroke="#ffffff" stroke-opacity=".18"/>
+  <path d="M62 46 Q72 36 82 46 Q72 56 62 46 Z" fill="none" stroke="#0a84ff" stroke-width="2.5" stroke-linejoin="round"/>
+  <circle cx="72" cy="46" r="3.5" fill="#0a84ff"/>
+  <text x="94" y="51" font-family="Monocraft, 'JetBrains Mono', ui-monospace, monospace" font-size="14" font-weight="700" fill="#ffffff">Look far away · 20 s</text>
+  <text x="44" y="102" font-family="Monocraft, 'JetBrains Mono', ui-monospace, monospace" font-size="17" font-weight="700" fill="#ffffff">Next break in 12 min</text>
+  <text x="44" y="124" font-family="Monocraft, 'JetBrains Mono', ui-monospace, monospace" font-size="13" fill="#ffffff" fill-opacity=".62">3 breaks today</text>
+  <text x="144" y="158" text-anchor="middle" font-family="Monocraft, 'JetBrains Mono', ui-monospace, monospace" font-size="13" fill="#ffffff" fill-opacity=".62">20 minutes, 20 feet, 20 seconds</text>
+</svg>
