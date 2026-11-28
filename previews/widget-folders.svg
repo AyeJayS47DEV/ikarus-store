@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="288" height="176" viewBox="0 0 288 176" role="img" aria-label="the Folders widget">
+  <!-- IKARUS — made by AyeJayS47 [IKARUS Software]: the preview picture of the Folders widget -->
+  <rect width="288" height="176" rx="24" fill="#06080d"/>
+  <rect x="1" y="1" width="286" height="174" rx="23" fill="none" stroke="#ffffff" stroke-opacity=".14" stroke-width="2"/>
+  <g font-family="Monocraft, 'JetBrains Mono', ui-monospace, monospace" fill="#ffffff" font-size="14">
+    <rect x="24" y="24" width="116" height="44" rx="22" fill="#ffffff" fill-opacity=".08"/><rect x="148" y="24" width="116" height="44" rx="22" fill="#ffffff" fill-opacity=".08"/>
+    <rect x="24" y="76" width="116" height="44" rx="22" fill="#ffffff" fill-opacity=".08"/><rect x="148" y="76" width="116" height="44" rx="22" fill="#ffffff" fill-opacity=".08"/>
+    <path d="M40 40h7l3 3h10v12h-20z" fill="#ffffff" fill-opacity=".8"/><text x="68" y="51">Downloads</text>
+    <path d="M164 40h7l3 3h10v12h-20z" fill="#ffffff" fill-opacity=".8"/><text x="192" y="51">Documents</text>
+    <path d="M40 92h7l3 3h10v12h-20z" fill="#ffffff" fill-opacity=".8"/><text x="68" y="103">Pictures</text>
+    <path d="M164 92h7l3 3h10v12h-20z" fill="#ffffff" fill-opacity=".8"/><text x="192" y="103">Projects</text>
+    <text x="144" y="156" text-anchor="middle" font-size="13" fill-opacity=".62">One tap to open</text>
+  </g>
+</svg>
